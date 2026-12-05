@@ -2,6 +2,9 @@
 
 Projeto para AB2 da disciplina de Paradigmas de Linguagens de Programação.
 
+Link para o vídeo de apresentação:
+https://drive.google.com/file/d/1HjVXyLFBPRlPHLW7OYKvTmla6jdMUneV/view?usp=sharing
+
 Integrantes:
 
 - Jeremias Victor Marinho Santos
